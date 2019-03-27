@@ -1,0 +1,4 @@
+Welcome to the TinkerDemo wiki!
+
+
+本项目是腾讯热修复补丁方案Tinker的接入Demo
